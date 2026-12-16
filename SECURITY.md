@@ -3,7 +3,7 @@
 If you've found a vulnerability in Convenux, the iPhone or Android app, convenux.com,
 db.convenux.com or their APIs, please tell us privately.
 
-Email [hello@convenux.com](mailto:hello@convenux.com) with "Security" in the subject line.
+Email [hello@kyzostudios.com](mailto:hello@kyzostudios.com) with "Security" in the subject line.
 Describe what you found, how to reproduce it, and what someone could do with it. Please
 don't post details publicly until we've fixed it.
 
